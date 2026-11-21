@@ -1,0 +1,80 @@
+.app { min-height: 100vh; }
+.header { position: relative; color: white; background: #342d2d; }
+.hero-banner { min-height: 340px; position: relative; display: flex; align-items: flex-end; overflow: visible; background: #66534d; }
+.hero-banner > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 42%; }
+.hero-banner::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg,rgba(30,24,24,.68),rgba(30,24,24,.08) 75%),linear-gradient(0deg,rgba(30,24,24,.22),transparent 45%); }
+.hero-copy { z-index: 1; width: min(1120px, calc(100% - 48px)); margin: 0 auto; padding: 44px 0 38px; }
+.eyebrow { font-size: 11px; letter-spacing: .22em; text-transform: uppercase; font-weight: 700; }
+.hero-copy h1 { max-width: 640px; margin: 12px 0 10px; font: 500 clamp(38px,6vw,68px)/1.05 var(--serif); letter-spacing: -.025em; color: white; }
+.hero-copy p { max-width: 450px; color: rgba(255,255,255,.84); font-size: 15px; line-height: 1.7; }
+.navigation { position: relative; z-index: 3; min-height: 68px; background: #fffdfa; color: var(--ink); border-bottom: 1px solid var(--line); }
+.nav-inner { width: min(1120px, calc(100% - 48px)); min-height: 68px; display: flex; align-items: center; justify-content: space-between; margin: auto; gap: 24px; }
+.logo { display: flex; flex-direction: column; text-decoration: none; line-height: 1.1; }
+.logo strong { font: 600 21px var(--serif); letter-spacing: .02em; }
+.logo span { margin-top: 4px; font-size: 9px; letter-spacing: .24em; text-transform: uppercase; color: var(--muted); }
+.navigation ul { display: flex; align-items: center; list-style: none; padding: 0; margin: 0; }
+.navigation li { position: relative; }
+.navigation li + li { border-left: 1px solid #e5dbd5; }
+.navigation li > a { display: block; padding: 8px 21px; color: #514a47; text-decoration: none; font-size: 13px; transition: color .2s; }
+.navigation li > a:hover, .navigation li:focus-within > a { color: var(--rose); }
+.submenu { position: absolute; display: none !important; top: 100%; left: 0; min-width: 190px; padding: 8px !important; background: white; border: 1px solid var(--line); box-shadow: 0 12px 28px #3626221a; }
+.submenu li + li { border: 0; }
+.submenu a { display: block; padding: 10px 12px; white-space: nowrap; font-size: 12px; text-decoration: none; }
+.navigation li:hover > .submenu, .navigation li:focus-within > .submenu { display: block !important; }
+.nav-cta { border: 0; border-radius: 3px; padding: 12px 18px; background: var(--rose); color: white; font-size: 12px; text-decoration: none; white-space: nowrap; transition: background .2s; }
+.nav-cta:hover { background: var(--rose-dark); }
+main { width: min(1120px, calc(100% - 48px)); margin: 0 auto; padding: 34px 0 72px; }
+.catalogue { min-width: 0; }
+.catalogue > h2 { margin: 0 0 6px; font: 500 clamp(30px,4vw,42px)/1.15 var(--serif); color: var(--ink); }
+.catalogue > h2::after { content: ''; display: block; width: 42px; height: 2px; margin-top: 15px; background: var(--rose); }
+.filters { display: flex; align-items: center; flex-wrap: wrap; gap: 15px 28px; margin: 20px 0 24px; padding: 15px 18px; background: #f3ede8; }
+.filters h2 { margin: 0; font: 600 11px 'DM Sans',sans-serif; letter-spacing: .14em; text-transform: uppercase; }
+.filter-options { display: flex; gap: 12px 24px; flex-wrap: wrap; }
+.filter-options label { display: flex; align-items: center; gap: 8px; color: #625954; font-size: 12px; cursor: pointer; }
+.filter-options input { accent-color: var(--rose); width: 15px; height: 15px; }
+.products { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 30px 22px; }
+.product { min-width: 0; padding-bottom: 14px; cursor: pointer; transition: transform .25s; }
+.product:hover { transform: translateY(-4px); }
+.product img { width: 100%; aspect-ratio: 4/5; object-fit: cover; background: #eee6e0; }
+.product h3 { margin: 13px 0 5px; font: 500 19px/1.35 var(--serif); color: var(--ink); }
+.product p { margin: 3px 0; color: var(--muted); font-size: 12px; }
+.product .price { margin-top: 9px; color: var(--rose-dark); font-size: 14px; font-weight: 700; }
+.pagination { display: flex; align-items: center; justify-content: center; gap: 18px; margin: 26px 0; color: var(--muted); font-size: 12px; }
+.pagination button { padding: 9px 14px; border: 1px solid var(--line); background: white; color: var(--ink); cursor: pointer; }
+.pagination button:disabled { opacity: .45; cursor: default; }
+.popup { position: fixed; z-index: 10; inset: 0; display: grid; place-items: center; padding: 20px; background: #211b1bd1; overflow-y: auto; }
+.popup-content { position: relative; width: min(680px,100%); max-height: min(90vh,900px); overflow: auto; padding: 30px; background: var(--paper); }
+.popup-close { position: absolute; z-index: 1; right: 14px; top: 10px; border: 0; background: transparent; color: var(--ink); font-size: 30px; cursor: pointer; }
+.popup-content h2 { margin: 0 36px 20px 0; font: 500 30px var(--serif); }
+.popup-content > img { width: min(100%,320px); max-height: 390px; object-fit: cover; margin-bottom: 18px; }
+.popup-content h3 { font: 500 23px var(--serif); }
+.popup-content p { margin: 7px 0; font-size: 13px; color: var(--muted); }
+.popup-content .calendar { margin-top: 20px; }
+.calendar h3 { font: 500 18px var(--serif); }
+.react-datepicker { border: 1px solid var(--line) !important; font-family: 'DM Sans',sans-serif !important; }
+.map { min-height: 400px; }
+@media (max-width: 760px) {
+  .hero-banner { min-height: 300px; }
+  .hero-copy, .nav-inner, main { width: min(100% - 32px, 600px); }
+  .nav-inner { flex-wrap: wrap; gap: 8px; padding: 13px 0; }
+  .navigation ul { order: 3; width: 100%; justify-content: space-between; }
+  .navigation li > a { padding: 10px 11px; font-size: 12px; }
+  .navigation li:first-child > a { padding-left: 0; }
+  .nav-cta { margin-left: auto; padding: 10px 12px; }
+  main { padding-top: 27px; }
+  .products { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 22px 14px; }
+}
+@media (max-width: 420px) {
+  .hero-copy, .nav-inner, main { width: calc(100% - 28px); }
+  .hero-banner { min-height: 265px; }
+  .hero-copy { padding-bottom: 28px; }
+  .hero-copy p { font-size: 13px; }
+  .navigation li > a { padding: 9px 7px; font-size: 11px; }
+  .navigation li + li { border-left: 0; }
+  .logo strong { font-size: 19px; }
+  .products { gap: 19px 11px; }
+  .product h3 { font-size: 16px; }
+  .popup-content { padding: 24px 18px; }
+  .pagination { gap: 8px; }
+  .pagination button { padding: 8px; font-size: 11px; }
+}

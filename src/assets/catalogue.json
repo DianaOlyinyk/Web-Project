@@ -1,0 +1,95 @@
+[
+  {
+    "id": "dress-001",
+    "title": "Ivory Lace Wedding Dress",
+    "category": "wedding",
+    "size": ["XS", "S", "M", "L"],
+    "price": 220,
+    "color": "Ivory",
+    "images": [
+      { "front": "/images/silver-front.avif" },
+      { "back": "/images/silver-back.avif" }
+    ],
+    "bookedRange": [
+      { "from": "2026-12-05", "to": "2026-12-08" }
+    ],
+    "review": 4.9
+  },
+  {
+    "id": "dress-002",
+    "title": "Midnight Satin Gown",
+    "category": "evening",
+    "size": ["S", "M", "L"],
+    "price": 180,
+    "color": "Midnight Blue",
+    "images": [
+      { "front": "/images/black-front.jpg" },
+      { "back": "/images/black-back.jpg" }
+    ],
+    "bookedRange": [
+      { "from": "2026-11-28", "to": "2026-11-30" },
+      { "from": "2026-12-20", "to": "2026-12-23" }
+    ],
+    "review": 4.7
+  },
+  {
+    "id": "dress-003",
+    "title": "Blush Tulle Evening Dress",
+    "category": "evening",
+    "size": ["XS", "S", "M"],
+    "price": 165,
+    "color": "Blush",
+    "images": [
+      { "front": "/images/fancy-front.jpg" },
+      { "back": "/images/fancy-back.jpg" }
+    ],
+    "bookedRange": [],
+    "review": 4.8
+  },
+  {
+    "id": "dress-004",
+    "title": "Classic White A-Line Dress",
+    "category": "wedding",
+    "size": ["S", "M", "L"],
+    "price": 195,
+    "color": "White",
+    "images": [
+      { "front": "/images/wedding-front.jpg" },
+      { "back": "/images/wedding-back.jpg" }
+    ],
+    "bookedRange": [
+      { "from": "2026-12-11", "to": "2026-12-13" }
+    ],
+    "review": 4.6
+  },
+  {
+    "id": "dress-005",
+    "title": "Ruby Red Cocktail Dress",
+    "category": "evening",
+    "size": ["XS", "S", "M", "L"],
+    "price": 150,
+    "color": "Ruby Red",
+    "images": [
+      { "front": "/images/red-front.jpg" },
+      { "back": "/images/red-back.jpg" }
+    ],
+    "bookedRange": [
+      { "from": "2027-01-08", "to": "2027-01-10" }
+    ],
+    "review": 4.5
+  },
+  {
+    "id": "dress-006",
+    "title": "Champagne Mermaid Wedding Dress",
+    "category": "wedding",
+    "size": ["S", "M", "L"],
+    "price": 240,
+    "color": "Champagne",
+    "images": [
+      { "front": "/images/dress.jpg" },
+      { "back": "/images/dress.jpg" }
+    ],
+    "bookedRange": [],
+    "review": 5
+  }
+]
