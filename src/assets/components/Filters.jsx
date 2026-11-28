@@ -7,13 +7,18 @@ function Filters() {
                     <input type="checkbox" />
                     В наявності
                 </label>
-                <label>
-                    <input type="checkbox" />
-                    Новинки
+                
+                <label> Розмір
+                    <select>
+                        <option value="XS">XS</option>
+                        <option value="S">S</option>
+                        <option value="M">M</option>
+                        <option value="L">L</option>
+                    </select>
                 </label>
-                <label>
-                    <input type="checkbox" />
-                    Розпродаж
+                <label> Ціна
+                    <input type="number" placeholder="Min" />
+                    <input type="number" placeholder="Max" />
                 </label>
             </div>
         </section>

@@ -7,8 +7,8 @@
     "price": 220,
     "color": "Ivory",
     "images": [
-      { "front": "/images/silver-front.avif" },
-      { "back": "/images/silver-back.avif" }
+      { "front": "/images/fancy-back.jpg" },
+      { "back": "/images/fancy-back.jpg" }
     ],
     "bookedRange": [
       { "from": "2026-12-05", "to": "2026-12-08" }
@@ -23,8 +23,8 @@
     "price": 180,
     "color": "Midnight Blue",
     "images": [
-      { "front": "/images/black-front.jpg" },
-      { "back": "/images/black-back.jpg" }
+      { "front": "/images/fancy-back.jpg" },
+      { "back": "/images/fancy-back.jpg" }
     ],
     "bookedRange": [
       { "from": "2026-11-28", "to": "2026-11-30" },
@@ -40,7 +40,7 @@
     "price": 165,
     "color": "Blush",
     "images": [
-      { "front": "/images/fancy-front.jpg" },
+      { "front": "/images/fancy-back.jpg" },
       { "back": "/images/fancy-back.jpg" }
     ],
     "bookedRange": [],
@@ -54,8 +54,8 @@
     "price": 195,
     "color": "White",
     "images": [
-      { "front": "/images/wedding-front.jpg" },
-      { "back": "/images/wedding-back.jpg" }
+      { "front": "/images/fancy-back.jpg" },
+      { "back": "/images/fancy-back.jpg" }
     ],
     "bookedRange": [
       { "from": "2026-12-11", "to": "2026-12-13" }
@@ -70,8 +70,8 @@
     "price": 150,
     "color": "Ruby Red",
     "images": [
-      { "front": "/images/red-front.jpg" },
-      { "back": "/images/red-back.jpg" }
+      { "front": "/images/fancy-back.jpg" },
+      { "back": "/images/fancy-back.jpg" }
     ],
     "bookedRange": [
       { "from": "2027-01-08", "to": "2027-01-10" }
@@ -86,8 +86,8 @@
     "price": 240,
     "color": "Champagne",
     "images": [
-      { "front": "/images/dress.jpg" },
-      { "back": "/images/dress.jpg" }
+      { "front": "/images/fancy-back.jpg" },
+      { "back": "/images/fancy-back.jpg" }
     ],
     "bookedRange": [],
     "review": 5
