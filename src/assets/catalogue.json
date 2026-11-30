@@ -3,7 +3,7 @@
     "id": "dress-001",
     "title": "Ivory Lace Wedding Dress",
     "category": "wedding",
-    "size": ["XS", "S", "M", "L"],
+    "size": "XS",
     "price": 220,
     "color": "Ivory",
     "images": [
@@ -19,7 +19,7 @@
     "id": "dress-002",
     "title": "Midnight Satin Gown",
     "category": "evening",
-    "size": ["S", "M", "L"],
+    "size": "M",
     "price": 180,
     "color": "Midnight Blue",
     "images": [
@@ -36,7 +36,7 @@
     "id": "dress-003",
     "title": "Blush Tulle Evening Dress",
     "category": "evening",
-    "size": ["XS", "S", "M"],
+    "size": "XS",
     "price": 165,
     "color": "Blush",
     "images": [
@@ -50,7 +50,7 @@
     "id": "dress-004",
     "title": "Classic White A-Line Dress",
     "category": "wedding",
-    "size": ["S", "M", "L"],
+    "size": "M",
     "price": 195,
     "color": "White",
     "images": [
@@ -66,7 +66,7 @@
     "id": "dress-005",
     "title": "Ruby Red Cocktail Dress",
     "category": "evening",
-    "size": ["XS", "S", "M", "L"],
+    "size": "L",
     "price": 150,
     "color": "Ruby Red",
     "images": [
@@ -82,7 +82,100 @@
     "id": "dress-006",
     "title": "Champagne Mermaid Wedding Dress",
     "category": "wedding",
-    "size": ["S", "M", "L"],
+    "size": "L",
+    "price": 240,
+    "color": "Champagne",
+    "images": [
+      { "front": "/images/fancy-back.jpg" },
+      { "back": "/images/fancy-back.jpg" }
+    ],
+    "bookedRange": [],
+    "review": 5
+  },
+  {
+    "id": "dress-007",
+    "title": "Ivory Lace Wedding Dress",
+    "category": "wedding",
+    "size": "XS",
+    "price": 220,
+    "color": "Ivory",
+    "images": [
+      { "front": "/images/fancy-back.jpg" },
+      { "back": "/images/fancy-back.jpg" }
+    ],
+    "bookedRange": [
+      { "from": "2026-12-05", "to": "2026-12-08" }
+    ],
+    "review": 4.9
+  },
+  {
+    "id": "dress-008",
+    "title": "Midnight Satin Gown",
+    "category": "evening",
+    "size": "M",
+    "price": 180,
+    "color": "Midnight Blue",
+    "images": [
+      { "front": "/images/fancy-back.jpg" },
+      { "back": "/images/fancy-back.jpg" }
+    ],
+    "bookedRange": [
+      { "from": "2026-11-28", "to": "2026-11-30" },
+      { "from": "2026-12-20", "to": "2026-12-23" }
+    ],
+    "review": 4.7
+  },
+  {
+    "id": "dress-009",
+    "title": "Blush Tulle Evening Dress",
+    "category": "evening",
+    "size": "XS",
+    "price": 165,
+    "color": "Blush",
+    "images": [
+      { "front": "/images/fancy-back.jpg" },
+      { "back": "/images/fancy-back.jpg" }
+    ],
+    "bookedRange": [],
+    "review": 4.8
+  },
+  {
+    "id": "dress-010",
+    "title": "Classic White A-Line Dress",
+    "category": "wedding",
+    "size": "M",
+    "price": 195,
+    "color": "White",
+    "images": [
+      { "front": "/images/fancy-back.jpg" },
+      { "back": "/images/fancy-back.jpg" }
+    ],
+    "bookedRange": [
+      { "from": "2026-12-11", "to": "2026-12-13" }
+    ],
+    "review": 4.6
+  },
+  {
+    "id": "dress-011",
+    "title": "Ruby Red Cocktail Dress",
+    "category": "evening",
+    "size": "L",
+    "price": 150,
+    "color": "Ruby Red",
+    "images": [
+      { "front": "/images/fancy-back.jpg" },
+      { "back": "/images/fancy-back.jpg" }
+    ],
+    "bookedRange": [
+      { "from": "2027-01-08", "to": "2027-01-10" }
+    ],
+    "review": 4.5
+  },
+  {
+    "id": "dress-012",
+    "title": "Champagne Mermaid Wedding Dress",
+    "category": "wedding",
+    "size": "L",
     "price": 240,
     "color": "Champagne",
     "images": [
@@ -92,4 +185,5 @@
     "bookedRange": [],
     "review": 5
   }
+  
 ]
