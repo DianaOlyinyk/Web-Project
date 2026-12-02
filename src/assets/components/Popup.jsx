@@ -1,5 +1,3 @@
-import Calendar from './Calendar';
-
 function Popup({ isOpen, onClose, children }) {
     if (!isOpen) return null;
 

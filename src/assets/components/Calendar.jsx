@@ -1,4 +1,3 @@
-import { useState } from 'react';
 import DatePicker from 'react-datepicker';
 import 'react-datepicker/dist/react-datepicker.css';
 
@@ -9,7 +8,7 @@ function parseLocalDate(value) {
 function SameDay(day1, day2)
 {
     return day1 && day2 && 
-    day1.getFullYear() ==  day2.getFullYear()  &&
+     day1.getFullYear() ==  day2.getFullYear()  &&
      day1.getMonth() ==  day2.getMonth() &&
      day1.getDate() == day2.getDate();
 }
@@ -65,9 +64,7 @@ function Calendar({ bookedRange = [],selectedDate, onSelectedDate }) {
                     }).format(d))}
                 </p>
             )}
-            {bookedIntervals.length > 0 && (
-                <p className="calendar-legend"><span aria-hidden="true" /> Дати вже заброньовані</p>
-            )}
+            
         </div>
     );
 }
